@@ -20,3 +20,4 @@ The NFC chip on the PCB is the NXP NT3H2111W0FHKH. The chip can store up to 888 
 <img width="1187" height="735" alt="image" src="https://github.com/user-attachments/assets/363df415-c733-44cb-b294-b3199909d6ec" />
 
 ### The BOM [can be found in bom.csv](bom.csv)
+Total price for 2 assembled PCBs with JLCPCB: 20.36 USD
